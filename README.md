@@ -1,2 +1,3 @@
 # ostatnie_z_pwi
-poprostu
+poprostu, ale nie na tyle
+a
